@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Local data
+sample_data/
+
+# Test caches
+.pytest_cache/
+
+# IDE folders
+.vscode/
+.cursor/
